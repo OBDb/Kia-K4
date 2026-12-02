@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     TP_R: 3.52941
   response: '7E803414509'
+- expected_values:
+    TP_R: 5.09804
+  response: 7E80341450D
+- expected_values:
+    TP_R: 5.4902
+  response: 7E80341450E
