@@ -4,6 +4,9 @@ test_cases:
     EXH_RATE: 12.2
   response: 7E804419E003D
 - expected_values:
+    EXH_RATE: 13.6
+  response: 7E804419E0044
+- expected_values:
     EXH_RATE: 14.4
   response: 7E804419E0048
 - expected_values:
