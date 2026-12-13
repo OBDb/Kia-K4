@@ -10,14 +10,23 @@ test_cases:
     EXH_RATE: 14.4
   response: 7E804419E0048
 - expected_values:
+    EXH_RATE: 15
+  response: 7E804419E004B
+- expected_values:
     EXH_RATE: 15.6
   response: 7E804419E004E
 - expected_values:
     EXH_RATE: 18.2
   response: 7E804419E005B
 - expected_values:
+    EXH_RATE: 18.8
+  response: 7E804419E005E
+- expected_values:
     EXH_RATE: 19
   response: 7E804419E005F
 - expected_values:
     EXH_RATE: 20.8
   response: 7E804419E0068
+- expected_values:
+    EXH_RATE: 22.8
+  response: 7E804419E0072
